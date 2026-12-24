@@ -1,0 +1,44 @@
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Celebrity Image Switcher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Celebrity Image Switcher</h1>
+
+    <div class="celebrity-box">
+
+        <img id="celebrity-image"
+             src="https://placehold.co/300x300?text=Select+a+Celebrity"
+             alt="Celebrity Image">
+
+        <h2 id="celebrity-name">Select a Celebrity</h2>
+
+        <div class="buttons">
+
+            <button onclick="changeCelebrity('Virat Kohli', 'images/virat.jpg', '#2563eb', 'solid')">
+                Virat Kohli
+            </button>
+
+            <button onclick="changeCelebrity('Taylor Swift', 'images/taylor.jpg', '#db2777', 'dashed')">
+                Taylor Swift
+            </button>
+
+            <button onclick="changeCelebrity('Cristiano Ronaldo', 'images/ronaldo.jpg', '#16a34a', 'double')">
+                Cristiano Ronaldo
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,113 @@
+
+
+/* Basic page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    text-align: center;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+/* Main heading */
+h1 {
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+/* Celebrity box */
+.celebrity-box {
+    background-color: white;
+    width: 400px;
+    max-width: 90%;
+    margin: auto;
+    padding: 25px;
+    border: 5px solid #999;
+    border-radius: 15px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, border-style 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Celebrity image */
+#celebrity-image {
+    display: block;
+    width: 300px !important;
+    height: 300px !important;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 12px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+
+/* Celebrity name */
+#celebrity-name {
+    color: #333;
+    margin: 20px 0;
+    font-size: 24px;
+}
+
+/* Button container */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* Buttons */
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: opacity 0.3s ease, transform 0.2s ease;
+}
+
+/* Virat Kohli button */
+button:nth-child(1) {
+    background-color: #2563eb;
+}
+
+/* Taylor Swift button */
+button:nth-child(2) {
+    background-color: #db2777;
+}
+
+/* Cristiano Ronaldo button */
+button:nth-child(3) {
+    background-color: #16a34a;
+}
+
+/* Button hover effect */
+button:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
+
+/* Mobile responsive design */
+@media (max-width: 480px) {
+    body {
+        padding: 25px 10px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .celebrity-box {
+        padding: 15px;
+    }
+
+    #celebrity-image {
+        height: 250px;
+    }
+}
